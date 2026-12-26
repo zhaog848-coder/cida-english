@@ -2,10 +2,11 @@
 
 # 词达 CiDa
 
-词达 CiDa——**免费**英语学习应用：采用谷歌 Pixel 风格的 **Material You** 界面，把复习、新词、短语、听力、文段与小测串成**一条学习流、一节课**，打开就能顺着学完一整课。**每周更新**，持续改进。
+词达 CiDa——**免费**英语学习应用，现已更新 **v1.1.0 完整版**（安卓与 Windows 包已替换为完整版）：采用谷歌 Pixel 风格的 **Material You** 界面，把复习、新词、短语、听力、文段与小测串成**一条学习流、一节课**，打开就能顺着学完一整课。**每周更新**，持续改进。
 
-## 最新版亮点
+## 最新版亮点（v1.1.0 完整版）
 
+- **v1.1.0 完整版**：安卓 CiDa.apk 与 Windows CiDa-Windows.zip 已替换为完整版，功能齐全，一次下载即可用全部学习功能；
 - **免费使用**：全部学习功能免费开放；
 - **账号登录，保存进度**：登录账号后学习进度、错题本、生词本自动保存，换设备也能接着学（苹果登录入口已预留，敬请期待）；
 - **谷歌 Pixel Material You 界面**：圆润卡片、柔和配色与清晰层级，界面清爽、操作顺手；
@@ -101,14 +102,15 @@
 
 ## 已完成
 
+- ✅ **v1.1.0 完整版**：安卓与 Windows 包已替换为完整版（见下方「下载」）；
 - ✅ **账号登录与进度保存**：登录后进度、错题本、生词本自动保存；
 - ✅ **意见收集**：应用内反馈入口已上线；
 - ✅ **守护宠物小组件**：守护宠物与桌面小组件已上线；
 - ✅ **48 词配图**：精选单词插图已上线；
-- ✅ **ZIP 下载**：CiDa.zip 已提供下载（见下方「下载」）；
-- ✅ **安卓 APK 下载**：CiDa.apk 已提供下载（见下方「下载」）；
-- ✅ **Windows 版下载**：CiDa-Windows.zip 已提供下载（见下方「下载」）；
-- ✅ **iOS IPA 下载**：CiDa.ipa（未签名）已提供下载，需自签（见下方「下载」）。
+- ✅ **ZIP 下载**：CiDa.zip 已提供下载（v1.0.0，见下方「下载」）；
+- ✅ **安卓 APK 下载**：CiDa.apk 完整版已提供下载（v1.1.0，见下方「下载」）；
+- ✅ **Windows 版下载**：CiDa-Windows.zip 完整版已提供下载（v1.1.0，见下方「下载」）；
+- ✅ **iOS IPA 下载**：CiDa.ipa（未签名，v1.0.0）已提供下载，需自签（见下方「下载」）。
 
 ## 后续计划
 
@@ -121,14 +123,15 @@
 
 词库数据来自开源项目 ECDICT，遵循 MIT 开源协议。感谢开源社区。
 
-## 下载（免费）
+## 下载（免费，v1.1.0 完整版）
 
+- **安卓 APK 完整版（v1.1.0，52.6 KB，最低支持 Android 7.0）**：[下载 CiDa.apk](https://github.com/zhaog848-coder/cida-english/releases/download/v1.1.0/CiDa.apk)，下载后在安卓手机（Android 7.0 及以上）上打开安装，如提示未知来源，允许浏览器安装即可。完整版功能齐全，推荐安卓用户下载这一版。
+- **Windows 完整版（v1.1.0，165 KB）**：[下载 CiDa-Windows.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.1.0/CiDa-Windows.zip)，在 Windows 电脑上下载后解压，打开即可使用。完整版功能齐全，推荐 Windows 用户下载这一版。
 - **ZIP 下载（v1.0.0，2.30 MB）**：[下载 CiDa.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.zip)
-- **安卓 APK（v1.0.0，44.6 KB，最低支持 Android 7.0）**：[下载 CiDa.apk](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.apk)，下载后在安卓手机（Android 7.0 及以上）上打开安装，如提示未知来源，允许浏览器安装即可。
-- **Windows 版（v1.0.0，161 KB）**：[下载 CiDa-Windows.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa-Windows.zip)，在 Windows 电脑上下载后解压，打开即可使用。
 - **iOS IPA 未签名版（v1.0.0，317 KB）**：[下载 CiDa.ipa](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.ipa)。此 IPA **未签名**，不能直接安装，需用 **AltStore / SideStore 自签**后安装，免费自签 **7 天过期**，到期需续签；也可有 Mac 的用户用 **Xcode 重编译壳**自行签名安装。
 - **iOS 推荐方式：Safari 添加到主屏幕**：用 Safari 打开词达网页版 → 点底部「分享」按钮 → 选择「添加到主屏幕」→ 点「添加」。之后主屏幕会出现词达图标，点开即可像 App 一样全屏使用，**免签名、不过期，推荐大多数 iPhone / iPad 用户用这种方式**。
-- Release 页面：https://github.com/zhaog848-coder/cida-english/releases/tag/v1.0.0
+- 最新 Release（v1.1.0 完整版）：https://github.com/zhaog848-coder/cida-english/releases/tag/v1.1.0
+- 旧版 Release（v1.0.0，含 CiDa.zip 与 CiDa.ipa）：https://github.com/zhaog848-coder/cida-english/releases/tag/v1.0.0
 
 ## 联系方式
 
