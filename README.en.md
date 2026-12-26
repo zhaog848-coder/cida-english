@@ -106,7 +106,8 @@ This repository includes the English training e-book `english-training-ebook.pdf
 - [x] **Guardian pet widget**: guardian pet and home-screen widget are live;
 - [x] **48 illustrated words**: selected word illustrations are live;
 - [x] **ZIP download**: CiDa.zip is available (see Download below);
-- [x] **Android APK download**: CiDa.apk is available (see Download below).
+- [x] **Android APK download**: CiDa.apk is available (see Download below);
+- [x] **Windows download**: CiDa-Windows.zip is available (see Download below).
 
 ## Roadmap
 
@@ -123,6 +124,7 @@ Vocabulary data comes from the open-source ECDICT project under the MIT License.
 
 - **ZIP download (v1.0.0, 2.30 MB)**: [Download CiDa.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.zip)
 - **Android APK (v1.0.0, 44.6 KB, requires Android 7.0 or later)**: [Download CiDa.apk](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.apk) - download and open it on your Android phone (Android 7.0+) to install; allow installs from your browser if prompted about unknown sources.
+- **Windows version (v1.0.0, 161 KB)**: [Download CiDa-Windows.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa-Windows.zip) - download it on your Windows PC, unzip, and open it to start learning.
 - **iOS (iPhone / iPad) - Add to Home Screen**: open the CiDa web version in Safari, tap the Share button, choose "Add to Home Screen", then tap "Add". A CiDa icon will appear on your Home Screen; tap it to use CiDa full-screen, just like an app.
 - Release page: https://github.com/zhaog848-coder/cida-english/releases/tag/v1.0.0
 
@@ -133,6 +135,3 @@ Vocabulary data comes from the open-source ECDICT project under the MIT License.
 - Email: zhaog848@gmail.com
 
 Questions or suggestions? Email us at zhaog848@gmail.com - we read and reply to every message.
-
-
-
