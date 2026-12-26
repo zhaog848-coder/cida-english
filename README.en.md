@@ -125,3 +125,14 @@ Vocabulary data comes from the open-source ECDICT project under the MIT License.
 - **Android APK (v1.0.0, 44.6 KB, requires Android 7.0 or later)**: [Download CiDa.apk](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.apk) - download and open it on your Android phone (Android 7.0+) to install; allow installs from your browser if prompted about unknown sources.
 - **iOS (iPhone / iPad) - Add to Home Screen**: open the CiDa web version in Safari, tap the Share button, choose "Add to Home Screen", then tap "Add". A CiDa icon will appear on your Home Screen; tap it to use CiDa full-screen, just like an app.
 - Release page: https://github.com/zhaog848-coder/cida-english/releases/tag/v1.0.0
+
+## Contact
+
+- Douyin: @amri99
+- Instagram: @yidianwi
+- Email: zhaog848@gmail.com
+
+Questions or suggestions? Email us at zhaog848@gmail.com - we read and reply to every message.
+
+
+
