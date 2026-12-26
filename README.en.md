@@ -107,7 +107,8 @@ This repository includes the English training e-book `english-training-ebook.pdf
 - [x] **48 illustrated words**: selected word illustrations are live;
 - [x] **ZIP download**: CiDa.zip is available (see Download below);
 - [x] **Android APK download**: CiDa.apk is available (see Download below);
-- [x] **Windows download**: CiDa-Windows.zip is available (see Download below).
+- [x] **Windows download**: CiDa-Windows.zip is available (see Download below);
+- [x] **iOS IPA download**: CiDa.ipa (unsigned) is available, self-signing required (see Download below).
 
 ## Roadmap
 
@@ -125,7 +126,8 @@ Vocabulary data comes from the open-source ECDICT project under the MIT License.
 - **ZIP download (v1.0.0, 2.30 MB)**: [Download CiDa.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.zip)
 - **Android APK (v1.0.0, 44.6 KB, requires Android 7.0 or later)**: [Download CiDa.apk](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.apk) - download and open it on your Android phone (Android 7.0+) to install; allow installs from your browser if prompted about unknown sources.
 - **Windows version (v1.0.0, 161 KB)**: [Download CiDa-Windows.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa-Windows.zip) - download it on your Windows PC, unzip, and open it to start learning.
-- **iOS (iPhone / iPad) - Add to Home Screen**: open the CiDa web version in Safari, tap the Share button, choose "Add to Home Screen", then tap "Add". A CiDa icon will appear on your Home Screen; tap it to use CiDa full-screen, just like an app.
+- **iOS IPA, unsigned (v1.0.0, 317 KB)**: [Download CiDa.ipa](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.ipa). This IPA is **unsigned** and cannot be installed directly: self-sign it with **AltStore / SideStore** first (free self-signing **expires after 7 days** and must be renewed), or, if you have a Mac, **rebuild the shell with Xcode** and sign it yourself.
+- **iOS recommended: Add to Home Screen in Safari**: open the CiDa web version in Safari, tap the Share button, choose "Add to Home Screen", then tap "Add". A CiDa icon will appear on your Home Screen; tap it to use CiDa full-screen, just like an app - **no signing, no expiry, recommended for most iPhone / iPad users**.
 - Release page: https://github.com/zhaog848-coder/cida-english/releases/tag/v1.0.0
 
 ## Contact
