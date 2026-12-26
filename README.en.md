@@ -2,17 +2,19 @@
 
 # CiDa - English Learning App
 
-CiDa is a **free** English learning app, now updated to **v1.1.0 Complete Edition** (the Android and Windows packages have been replaced with the complete edition). It has a Google Pixel-style **Material You** interface with a **splash animation**, and each lesson is **one learning flow**: review, new words, phrases, listening, a passage, and a quiz are strung together in a single session. **Updated weekly.**
+CiDa is a **free** English learning app, now updated to **v1.1.0 Complete Edition** (the Android and Windows packages have been replaced with the complete edition). It features a **Liquid Glass** interface with Google Pixel-style **Material You** design and a **splash animation**; your **study plan comes first** - open the app, see today's plan, then learn through **one learning flow, one lesson**. **Speed-optimized** for faster startup and smoother switching. **Updated weekly.**
 
 ## Highlights of the Latest Version (v1.1.0 Complete Edition)
 
+- **Study plan first**: your study plan and today's tasks are front and center when you open the app - set the goal first, then learn;
+- **Liquid Glass interface**: translucent Liquid Glass cards and buttons with Material You colors, beautiful and easy to use;
+- **Speed optimization**: faster startup, page turns, word lookups, and module switching - open and learn, no lag;
 - **v1.1.0 Complete Edition**: the Android CiDa.apk and Windows CiDa-Windows.zip packages have been replaced with the complete edition - all features included in one download;
 - **Splash animation**: a polished opening animation plays when you launch the app, before you start learning;
 - **Photo translation**: point your camera at English text and get it translated - textbooks, exam papers, signs, and menus, snapped and understood in seconds;
 - **AI error correction**: when you write sentences or do exercises, AI points out your mistakes and shows the correction, so you can see exactly what went wrong;
 - **Free to use**: all learning features are free;
 - **Account sign-in with saved progress**: sign in and your progress, mistake book, and word list are saved automatically, so you can switch devices and keep learning (Sign in with Apple is reserved and coming soon);
-- **Google Pixel Material You interface**: rounded cards, soft colors, and a clear visual hierarchy;
 - **One learning flow, one lesson**: every lesson runs through "Review -> New Words -> Phrases -> Listening -> Passage -> Quiz";
 - **Daily volume by age group and goal**: recommended amounts by age group and goal, or choose your own pace - **20 / 30 / 50 words per day**;
 - **Automatic word pronunciation and shadowing**: words are read aloud automatically, and you can shadow them;
@@ -33,9 +35,17 @@ Problems it solves: not knowing your current level or where to start; a small vo
 
 ## Features
 
-### Splash Animation
+### Study Plan First
 
-Every time you open CiDa, a **splash animation** plays before the home screen - learning with a little ceremony.
+CiDa puts your **study plan first**: open the app and you immediately see your personalized plan, today's tasks, and your progress. Enter your age, grade, current level, goal, and weekly study time to generate a plan made for you; check the plan first, then start learning - clear goals, steady pace.
+
+### Liquid Glass Interface and Splash Animation
+
+The interface uses a **Liquid Glass** look: translucent, soft glass cards and buttons with Google Pixel-style Material You colors and rounded hierarchy. Every time you open CiDa, a **splash animation** plays before the home screen - learning with a little ceremony.
+
+### Speed Optimization
+
+With **speed optimization**, the app starts faster and flashcards, word lookups, photo translation, and module switching are all smoother - even on modest phones, open and learn without waiting.
 
 ### Photo Translation
 
@@ -92,10 +102,9 @@ Words are **read aloud automatically** while you learn, and **shadowing** practi
 - **Check-ins, XP, streak flames, levels, and make-up cards**: visible progress that keeps you coming back;
 - **Fresh content daily with rotating themes**: new material every day for broader coverage.
 
-### Personalized Plan and Shadowing/Listening Training
+### Shadowing and Listening Training
 
-- **Personalized plan**: enter your age, grade, current level, goal, and weekly study time to get a plan made for you;
-- **Shadowing and listening training**: shadow reading (speed control, looping, hidden-text blind listening), sentence dictation, and word dictation.
+**Shadowing and listening training**: shadow reading (speed control, looping, hidden-text blind listening), sentence dictation, and word dictation.
 
 ### Mistake Book, Word List, and Weekend Mode
 
@@ -117,6 +126,9 @@ This repository includes the English training e-book `english-training-ebook.pdf
 
 ## Done
 
+- [x] **Liquid Glass interface**: the Liquid Glass look is live;
+- [x] **Study plan first**: plan and today's tasks shown first on open;
+- [x] **Speed optimization**: faster startup and switching;
 - [x] **v1.1.0 Complete Edition**: Android and Windows packages replaced with the complete edition (see Download below);
 - [x] **Splash animation**: the opening animation is live;
 - [x] **Photo translation**: camera recognition and translation is live;
