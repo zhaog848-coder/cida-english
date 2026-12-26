@@ -125,3 +125,13 @@
 - **安卓 APK（v1.0.0，44.6 KB，最低支持 Android 7.0）**：[下载 CiDa.apk](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.apk)，下载后在安卓手机（Android 7.0 及以上）上打开安装，如提示未知来源，允许浏览器安装即可。
 - **iOS（iPhone / iPad）添加到主屏幕**：用 Safari 打开词达网页版 → 点底部「分享」按钮 → 选择「添加到主屏幕」→ 点「添加」。之后主屏幕会出现词达图标，点开即可像 App 一样全屏使用。
 - Release 页面：https://github.com/zhaog848-coder/cida-english/releases/tag/v1.0.0
+
+## 联系方式
+
+- 抖音：@amri99
+- Instagram：@yidianwi
+- 邮箱：zhaog848@gmail.com
+
+使用中有任何问题或建议，欢迎发邮件到 zhaog848@gmail.com，我们会认真回复。
+
+
