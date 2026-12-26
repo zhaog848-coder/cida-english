@@ -1,51 +1,63 @@
 [简体中文](README.md) | [English](README.en.md)
 
-# CiDa — English Learning App
+# CiDa - English Learning App
 
-CiDa is an English learning app with a Google Pixel-style **Material You** interface. Each lesson is **one learning flow**: review, new words, phrases, listening, a passage, and a quiz are strung together in a single session, so you can open the app and learn through a complete lesson without jumping between modules.
+CiDa is a **free** English learning app with a Google Pixel-style **Material You** interface. Each lesson is **one learning flow**: review, new words, phrases, listening, a passage, and a quiz are strung together in a single session. **Updated weekly.**
 
 ## Highlights of the Latest Version
 
-- **Google Pixel Material You interface**: rounded cards, soft colors, and a clear visual hierarchy — clean and easy to use;
-- **One learning flow, one lesson**: every lesson runs through "Review → New Words → Phrases → Listening → Passage → Quiz", closing the loop of learning, practice, and testing in one session;
-- **Daily volume by age group and goal**: recommended amounts based on your age group and learning goal, or choose your own pace — **20 / 30 / 50 words per day**;
-- **Automatic word pronunciation and shadowing**: words are read aloud automatically, and you can shadow them to hear clearly, pronounce accurately, and remember longer;
-- **Phrases and passages**: **240 phrases** and **16 passages** built around IELTS and TOEFL topics, so you pick up expressions in context;
-- **10,289-word wordbook**: a large vocabulary library organized by level tracks (Foundation / CET-4 / CET-6 / IELTS / TOEFL) — test your level first, then learn on the track that fits you;
+- **Free to use**: all learning features are free;
+- **Account sign-in with saved progress**: sign in and your progress, mistake book, and word list are saved automatically, so you can switch devices and keep learning (Sign in with Apple is reserved and coming soon);
+- **Google Pixel Material You interface**: rounded cards, soft colors, and a clear visual hierarchy;
+- **One learning flow, one lesson**: every lesson runs through "Review -> New Words -> Phrases -> Listening -> Passage -> Quiz";
+- **Daily volume by age group and goal**: recommended amounts by age group and goal, or choose your own pace - **20 / 30 / 50 words per day**;
+- **Automatic word pronunciation and shadowing**: words are read aloud automatically, and you can shadow them;
+- **48 illustrated words**: 48 selected words come with illustrations, so pictures help you remember;
+- **Guardian pet and home-screen widget**: a guardian pet study buddy checks in with you, and a widget shows your daily progress at a glance;
+- **Feedback collection**: send suggestions and corrections in the app; feedback goes into the weekly update list;
+- **Phrases and passages**: **240 phrases** and **16 passages** built around IELTS and TOEFL topics;
+- **10,289 words in total**: a wordbook organized by level tracks (Foundation / CET-4 / CET-6 / IELTS / TOEFL) - test your level first, then learn on the track that fits you;
 - **Interface languages**: 简体中文 (Simplified Chinese), 繁體中文 (Traditional Chinese), 粤语 (Cantonese), 日本語 (Japanese), 한국어 (Korean), Bahasa Melayu (Malay), and English;
-- **Companion e-book**: a **95-page** English training e-book you can download for offline study.
+- **Companion e-book**: a **95-page** English training e-book for offline study;
+- **Weekly updates**: a new update every week with fixes, new content, and improvements.
 
 ## Positioning: Test First, Then Train by Level
 
-In one line: CiDa first measures your level, then trains you on the track that matches it. A short placement check shows where you stand, then a large wordbook, fixed daily tasks, and shadowing/listening practice move you up step by step.
+In one line: CiDa is a free English learning app that first measures your level, then trains you on the track that matches it. A short placement check shows where you stand, then a large wordbook, fixed daily tasks, and shadowing/listening practice move you up step by step.
 
-Problems it solves: not knowing your current level or where to start; a small vocabulary with no order or method for building it; no sense of how much to study each day, making it hard to keep going; no ready-made sets of phrases, listening material, and passages; being able to read and choose answers but not to listen or speak along.
+Problems it solves: not knowing your current level or where to start; a small vocabulary with no order or method for building it; no sense of how much to study each day; no ready-made sets of phrases, listening material, and passages; being able to read and choose answers but not to listen or speak along; losing your progress when you change phones.
 
 ## Features
 
+### Account Sign-In and Saved Progress
+
+Register and sign in, and your learning progress, daily check-ins, mistake book, and word list are saved to your account. Sign in on another device and pick up right where you left off. **Sign in with Apple is reserved** and will open in a future version.
+
 ### One Learning Flow, One Lesson
 
-Each lesson is a complete learning flow: **review** old words first, then learn **new words**, practice **phrases**, do **listening**, read a **passage**, and finish with a **quiz**. Six stages strung together — input and output, memory and testing, all in one lesson.
+Each lesson is a complete learning flow: **review** old words first, then learn **new words**, practice **phrases**, do **listening**, read a **passage**, and finish with a **quiz**. Six stages strung together - input and output, memory and testing, all in one lesson.
 
-### Daily Volume by Age Group and Goal — 20 / 30 / 50 Words
+### Daily Volume by Age Group and Goal - 20 / 30 / 50 Words
 
-Study volume is set by **age group** and **learning goal**: different ages and goals (Foundation, CET-4/6, IELTS, TOEFL) get different recommended amounts. You can also pick **20, 30, or 50 words a day** yourself — less on busy days, more when you have time, without breaking the plan.
+Study volume is set by **age group** and **learning goal**: different ages and goals (Foundation, CET-4/6, IELTS, TOEFL) get different recommended amounts. You can also pick **20, 30, or 50 words a day** yourself.
 
-### 10,289-Word Wordbook (Open-Source ECDICT)
+### 10,289 Words in Total (Open-Source ECDICT)
 
-The wordbook holds **10,289 words** across level tracks:
+The wordbook is organized by level tracks. **How the counts work**: the numbers below are the **new words added at each track**; adding the new words of every track gives a **cumulative total of 10,289 words**:
 
-- Foundation: 1,599 words;
-- CET-4: 2,400 words;
-- CET-6: 2,300 words;
-- IELTS: 1,590 words;
-- TOEFL: 2,400 words.
+| Track | New words in this track | Cumulative total |
+| --- | ---: | ---: |
+| Foundation | 1,599 | 1,599 |
+| CET-4 | 2,400 | 3,999 |
+| CET-6 | 2,300 | 6,299 |
+| IELTS | 1,590 | 7,889 |
+| TOEFL | 2,400 | 10,289 |
 
-Vocabulary data comes from the open-source **ECDICT** project under the **MIT License**, credited here with thanks. Swipe through flashcards to screen words quickly, or follow the wordbook lesson by lesson — your choice.
+Vocabulary data comes from the open-source **ECDICT** project under the **MIT License**, credited here with thanks. Swipe through flashcards to screen words quickly, or follow the wordbook lesson by lesson.
 
-### Automatic Pronunciation and Shadowing
+### Automatic Pronunciation, Shadowing, and 48 Illustrated Words
 
-Words are **read aloud automatically** while you learn, so you hear them before you memorize them; **shadowing** practice lets you repeat along and compare. Look up any English word for its phonetics, part of speech, definitions, examples, synonyms, and a Chinese reference; play pronunciation, shadow at slow speed, get spelling suggestions when you mistype, and save new words to your word list.
+Words are **read aloud automatically** while you learn, and **shadowing** practice lets you repeat along and compare. **48 selected words come with illustrations** for picture-based memory. Look up any English word for its phonetics, part of speech, definitions, examples, synonyms, and a Chinese reference; play pronunciation, shadow at slow speed, get spelling suggestions when you mistype, and save new words to your word list.
 
 ### 240 Phrases and 16 Passages (IELTS / TOEFL Topics)
 
@@ -53,16 +65,21 @@ Words are **read aloud automatically** while you learn, so you hear them before 
 - **16 passages**: reading/listening passages on IELTS and TOEFL topics, for learning vocabulary and expressions in real context;
 - Plus spoken sentences, listening exercises, and scenario dialogues that plug into each lesson's learning flow.
 
+### Guardian Pet and Home-Screen Widget
+
+- **Guardian pet**: your study buddy checks in with you every day and grows as you keep learning;
+- **Home-screen widget**: put your guardian pet and today's progress on your phone's home screen, see what is left at a glance, and tap to jump straight into learning.
+
 ### Daily Tasks, Check-Ins, and Motivation
 
-- **Daily tasks**: today's study is generated from your chosen volume — open the app and you know what to practice;
+- **Daily tasks**: today's study is generated from your chosen volume;
 - **Check-ins, XP, streak flames, levels, and make-up cards**: visible progress that keeps you coming back;
-- **Fresh content daily with rotating themes**: new material every day for broader coverage of words and expressions.
+- **Fresh content daily with rotating themes**: new material every day for broader coverage.
 
 ### Personalized Plan and Shadowing/Listening Training
 
 - **Personalized plan**: enter your age, grade, current level, goal, and weekly study time to get a plan made for you;
-- **Shadowing and listening training**: shadow reading (speed control, looping, hidden-text blind listening), sentence dictation, and word dictation — focused practice for listening and speaking.
+- **Shadowing and listening training**: shadow reading (speed control, looping, hidden-text blind listening), sentence dictation, and word dictation.
 
 ### Mistake Book, Word List, and Weekend Mode
 
@@ -70,32 +87,41 @@ Words are **read aloud automatically** while you learn, so you hear them before 
 - **Word list**: new words from practice and lookups gathered for repeated review;
 - **Weekend mode**: lighter review-focused sessions on weekends, so the streak never breaks.
 
+### Feedback Collection
+
+The app includes a **feedback** entry: feature suggestions, content corrections, and general comments are all welcome. We read every submission and fold improvements into the **weekly updates**.
+
 ### Interface Languages
 
-The interface is available in: **简体中文 (Simplified Chinese), 繁體中文 (Traditional Chinese), 粤语 (Cantonese), 日本語 (Japanese), 한국어 (Korean), Bahasa Melayu (Malay), and English** — learners from different language backgrounds can all use CiDa comfortably.
+The interface is available in: **简体中文 (Simplified Chinese), 繁體中文 (Traditional Chinese), 粤语 (Cantonese), 日本語 (Japanese), 한국어 (Korean), Bahasa Melayu (Malay), and English**.
 
 ### Companion E-Book (95 Pages)
 
 This repository includes the English training e-book `english-training-ebook.pdf`, **95 pages** in total. Download it for offline reading alongside the in-app learning flow.
 
+## Done
+
+- [x] **Account sign-in with saved progress**: progress, mistake book, and word list saved to your account;
+- [x] **Feedback collection**: in-app feedback entry is live;
+- [x] **Guardian pet widget**: guardian pet and home-screen widget are live;
+- [x] **48 illustrated words**: selected word illustrations are live;
+- [x] **ZIP download**: CiDa.zip is available (see Download below);
+- [x] **Android APK download**: CiDa.apk is available (see Download below).
+
 ## Roadmap
 
-- **Account sign-in**: registration and login, with learning progress, mistake book, and word list synced across devices;
+- **Sign in with Apple**: the entry point is reserved and will open in a future version;
 - **WeChat Mini Program**: a WeChat Mini Program version linked to your account, so you can learn anytime from your phone;
-- **User feedback and continuous improvement**: listening to users and steadily refining the learning flow, content, and interface;
-- **Updates every two weeks**: a steady release cadence of roughly one upgrade every two weeks;
-- **ZIP download**: a packaged ZIP download for grabbing everything at once and using it offline.
+- **Continuous improvement**: refining the learning flow, content, and interface based on collected feedback;
+- **Weekly updates**: keeping a steady cadence of one update every week.
 
 ## Open Source
 
 Vocabulary data comes from the open-source ECDICT project under the MIT License. Thanks to the open-source community.
 
-## Download
+## Download (Free)
 
-- **ZIP download (v1.0.0)**: [Download CiDa.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.zip)
+- **ZIP download (v1.0.0, 2.30 MB)**: [Download CiDa.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.zip)
+- **Android APK (v1.0.0, 44.6 KB, requires Android 7.0 or later)**: [Download CiDa.apk](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.apk) - download and open it on your Android phone (Android 7.0+) to install; allow installs from your browser if prompted about unknown sources.
+- **iOS (iPhone / iPad) - Add to Home Screen**: open the CiDa web version in Safari, tap the Share button, choose "Add to Home Screen", then tap "Add". A CiDa icon will appear on your Home Screen; tap it to use CiDa full-screen, just like an app.
 - Release page: https://github.com/zhaog848-coder/cida-english/releases/tag/v1.0.0
-
-
-
-- **Android APK (v1.0.0)**: [Download CiDa.apk](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.apk) — download and open it on your Android phone to install (allow installs from your browser if prompted about unknown sources).
-- **iOS (iPhone / iPad) — Add to Home Screen**: open the CiDa web version in Safari → tap the Share button → choose "Add to Home Screen" → tap "Add". A CiDa icon will appear on your Home Screen; tap it to use CiDa full-screen, just like an app.
