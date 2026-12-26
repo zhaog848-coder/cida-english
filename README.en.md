@@ -2,10 +2,11 @@
 
 # CiDa - English Learning App
 
-CiDa is a **free** English learning app with a Google Pixel-style **Material You** interface. Each lesson is **one learning flow**: review, new words, phrases, listening, a passage, and a quiz are strung together in a single session. **Updated weekly.**
+CiDa is a **free** English learning app, now updated to **v1.1.0 Complete Edition** (the Android and Windows packages have been replaced with the complete edition). It has a Google Pixel-style **Material You** interface, and each lesson is **one learning flow**: review, new words, phrases, listening, a passage, and a quiz are strung together in a single session. **Updated weekly.**
 
-## Highlights of the Latest Version
+## Highlights of the Latest Version (v1.1.0 Complete Edition)
 
+- **v1.1.0 Complete Edition**: the Android CiDa.apk and Windows CiDa-Windows.zip packages have been replaced with the complete edition - all features included in one download;
 - **Free to use**: all learning features are free;
 - **Account sign-in with saved progress**: sign in and your progress, mistake book, and word list are saved automatically, so you can switch devices and keep learning (Sign in with Apple is reserved and coming soon);
 - **Google Pixel Material You interface**: rounded cards, soft colors, and a clear visual hierarchy;
@@ -101,14 +102,15 @@ This repository includes the English training e-book `english-training-ebook.pdf
 
 ## Done
 
+- [x] **v1.1.0 Complete Edition**: Android and Windows packages replaced with the complete edition (see Download below);
 - [x] **Account sign-in with saved progress**: progress, mistake book, and word list saved to your account;
 - [x] **Feedback collection**: in-app feedback entry is live;
 - [x] **Guardian pet widget**: guardian pet and home-screen widget are live;
 - [x] **48 illustrated words**: selected word illustrations are live;
-- [x] **ZIP download**: CiDa.zip is available (see Download below);
-- [x] **Android APK download**: CiDa.apk is available (see Download below);
-- [x] **Windows download**: CiDa-Windows.zip is available (see Download below);
-- [x] **iOS IPA download**: CiDa.ipa (unsigned) is available, self-signing required (see Download below).
+- [x] **ZIP download**: CiDa.zip is available (v1.0.0, see Download below);
+- [x] **Android APK download**: CiDa.apk Complete Edition is available (v1.1.0, see Download below);
+- [x] **Windows download**: CiDa-Windows.zip Complete Edition is available (v1.1.0, see Download below);
+- [x] **iOS IPA download**: CiDa.ipa (unsigned, v1.0.0) is available, self-signing required (see Download below).
 
 ## Roadmap
 
@@ -121,14 +123,15 @@ This repository includes the English training e-book `english-training-ebook.pdf
 
 Vocabulary data comes from the open-source ECDICT project under the MIT License. Thanks to the open-source community.
 
-## Download (Free)
+## Download (Free, v1.1.0 Complete Edition)
 
+- **Android APK Complete Edition (v1.1.0, 52.6 KB, requires Android 7.0 or later)**: [Download CiDa.apk](https://github.com/zhaog848-coder/cida-english/releases/download/v1.1.0/CiDa.apk) - download and open it on your Android phone (Android 7.0+) to install; allow installs from your browser if prompted about unknown sources. The Complete Edition includes all features and is the recommended download for Android users.
+- **Windows Complete Edition (v1.1.0, 165 KB)**: [Download CiDa-Windows.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.1.0/CiDa-Windows.zip) - download it on your Windows PC, unzip, and open it to start learning. The Complete Edition includes all features and is the recommended download for Windows users.
 - **ZIP download (v1.0.0, 2.30 MB)**: [Download CiDa.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.zip)
-- **Android APK (v1.0.0, 44.6 KB, requires Android 7.0 or later)**: [Download CiDa.apk](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.apk) - download and open it on your Android phone (Android 7.0+) to install; allow installs from your browser if prompted about unknown sources.
-- **Windows version (v1.0.0, 161 KB)**: [Download CiDa-Windows.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa-Windows.zip) - download it on your Windows PC, unzip, and open it to start learning.
 - **iOS IPA, unsigned (v1.0.0, 317 KB)**: [Download CiDa.ipa](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.ipa). This IPA is **unsigned** and cannot be installed directly: self-sign it with **AltStore / SideStore** first (free self-signing **expires after 7 days** and must be renewed), or, if you have a Mac, **rebuild the shell with Xcode** and sign it yourself.
 - **iOS recommended: Add to Home Screen in Safari**: open the CiDa web version in Safari, tap the Share button, choose "Add to Home Screen", then tap "Add". A CiDa icon will appear on your Home Screen; tap it to use CiDa full-screen, just like an app - **no signing, no expiry, recommended for most iPhone / iPad users**.
-- Release page: https://github.com/zhaog848-coder/cida-english/releases/tag/v1.0.0
+- Latest release (v1.1.0 Complete Edition): https://github.com/zhaog848-coder/cida-english/releases/tag/v1.1.0
+- Previous release (v1.0.0, with CiDa.zip and CiDa.ipa): https://github.com/zhaog848-coder/cida-english/releases/tag/v1.0.0
 
 ## Contact
 
