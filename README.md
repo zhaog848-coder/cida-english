@@ -89,3 +89,10 @@
 ## 开源说明
 
 词库数据来自开源项目 ECDICT，遵循 MIT 开源协议。感谢开源社区。
+
+## 下载
+
+- **ZIP 下载（v1.0.0）**：[下载 CiDa.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.zip)
+- Release 页面：https://github.com/zhaog848-coder/cida-english/releases/tag/v1.0.0
+
+
