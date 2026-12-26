@@ -2,11 +2,14 @@
 
 # CiDa - English Learning App
 
-CiDa is a **free** English learning app, now updated to **v1.1.0 Complete Edition** (the Android and Windows packages have been replaced with the complete edition). It has a Google Pixel-style **Material You** interface, and each lesson is **one learning flow**: review, new words, phrases, listening, a passage, and a quiz are strung together in a single session. **Updated weekly.**
+CiDa is a **free** English learning app, now updated to **v1.1.0 Complete Edition** (the Android and Windows packages have been replaced with the complete edition). It has a Google Pixel-style **Material You** interface with a **splash animation**, and each lesson is **one learning flow**: review, new words, phrases, listening, a passage, and a quiz are strung together in a single session. **Updated weekly.**
 
 ## Highlights of the Latest Version (v1.1.0 Complete Edition)
 
 - **v1.1.0 Complete Edition**: the Android CiDa.apk and Windows CiDa-Windows.zip packages have been replaced with the complete edition - all features included in one download;
+- **Splash animation**: a polished opening animation plays when you launch the app, before you start learning;
+- **Photo translation**: point your camera at English text and get it translated - textbooks, exam papers, signs, and menus, snapped and understood in seconds;
+- **AI error correction**: when you write sentences or do exercises, AI points out your mistakes and shows the correction, so you can see exactly what went wrong;
 - **Free to use**: all learning features are free;
 - **Account sign-in with saved progress**: sign in and your progress, mistake book, and word list are saved automatically, so you can switch devices and keep learning (Sign in with Apple is reserved and coming soon);
 - **Google Pixel Material You interface**: rounded cards, soft colors, and a clear visual hierarchy;
@@ -26,9 +29,21 @@ CiDa is a **free** English learning app, now updated to **v1.1.0 Complete Editio
 
 In one line: CiDa is a free English learning app that first measures your level, then trains you on the track that matches it. A short placement check shows where you stand, then a large wordbook, fixed daily tasks, and shadowing/listening practice move you up step by step.
 
-Problems it solves: not knowing your current level or where to start; a small vocabulary with no order or method for building it; no sense of how much to study each day; no ready-made sets of phrases, listening material, and passages; being able to read and choose answers but not to listen or speak along; losing your progress when you change phones.
+Problems it solves: not knowing your current level or where to start; a small vocabulary with no order or method for building it; no sense of how much to study each day; no ready-made sets of phrases, listening material, and passages; being able to read and choose answers but not to listen or speak along; losing your progress when you change phones; having to switch to a dictionary app for every new word or sentence.
 
 ## Features
+
+### Splash Animation
+
+Every time you open CiDa, a **splash animation** plays before the home screen - learning with a little ceremony.
+
+### Photo Translation
+
+See English you do not understand? **Take a photo and get it translated**: textbook passages, exam questions, signs, and restaurant menus are recognized and translated automatically, no typing word by word.
+
+### AI Error Correction
+
+When you write English sentences or do exercises, **AI error correction** checks your spelling and grammar, shows where the mistake is and how to fix it, so the same errors happen less and less.
 
 ### Account Sign-In and Saved Progress
 
@@ -103,6 +118,9 @@ This repository includes the English training e-book `english-training-ebook.pdf
 ## Done
 
 - [x] **v1.1.0 Complete Edition**: Android and Windows packages replaced with the complete edition (see Download below);
+- [x] **Splash animation**: the opening animation is live;
+- [x] **Photo translation**: camera recognition and translation is live;
+- [x] **AI error correction**: AI spelling/grammar checking with corrections is live;
 - [x] **Account sign-in with saved progress**: progress, mistake book, and word list saved to your account;
 - [x] **Feedback collection**: in-app feedback entry is live;
 - [x] **Guardian pet widget**: guardian pet and home-screen widget are live;
@@ -129,7 +147,7 @@ Vocabulary data comes from the open-source ECDICT project under the MIT License.
 - **Windows Complete Edition (v1.1.0, 165 KB)**: [Download CiDa-Windows.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.1.0/CiDa-Windows.zip) - download it on your Windows PC, unzip, and open it to start learning. The Complete Edition includes all features and is the recommended download for Windows users.
 - **ZIP download (v1.0.0, 2.30 MB)**: [Download CiDa.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.zip)
 - **iOS IPA, unsigned (v1.0.0, 317 KB)**: [Download CiDa.ipa](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.ipa). This IPA is **unsigned** and cannot be installed directly: self-sign it with **AltStore / SideStore** first (free self-signing **expires after 7 days** and must be renewed), or, if you have a Mac, **rebuild the shell with Xcode** and sign it yourself.
-- **iOS recommended: Add to Home Screen in Safari**: open the CiDa web version in Safari, tap the Share button, choose "Add to Home Screen", then tap "Add". A CiDa icon will appear on your Home Screen; tap it to use CiDa full-screen, just like an app - **no signing, no expiry, recommended for most iPhone / iPad users**.
+- **iPhone / iPad recommended: open the online version in Safari and Add to Home Screen**: on your iPhone, **open the CiDa online version in Safari** (the public URL is not published yet and will be announced here once it is), tap the Share button, choose "Add to Home Screen", then tap "Add". A CiDa icon will appear on your Home Screen; tap it to use CiDa full-screen, just like an app - **no signing, no expiry, recommended for most iPhone / iPad users**.
 - Latest release (v1.1.0 Complete Edition): https://github.com/zhaog848-coder/cida-english/releases/tag/v1.1.0
 - Previous release (v1.0.0, with CiDa.zip and CiDa.ipa): https://github.com/zhaog848-coder/cida-english/releases/tag/v1.0.0
 
