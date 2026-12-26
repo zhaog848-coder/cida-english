@@ -89,3 +89,10 @@ This repository includes the English training e-book `english-training-ebook.pdf
 ## Open Source
 
 Vocabulary data comes from the open-source ECDICT project under the MIT License. Thanks to the open-source community.
+
+## Download
+
+- **ZIP download (v1.0.0)**: [Download CiDa.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.zip)
+- Release page: https://github.com/zhaog848-coder/cida-english/releases/tag/v1.0.0
+
+
