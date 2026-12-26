@@ -106,7 +106,8 @@
 - ✅ **守护宠物小组件**：守护宠物与桌面小组件已上线；
 - ✅ **48 词配图**：精选单词插图已上线；
 - ✅ **ZIP 下载**：CiDa.zip 已提供下载（见下方「下载」）；
-- ✅ **安卓 APK 下载**：CiDa.apk 已提供下载（见下方「下载」）。
+- ✅ **安卓 APK 下载**：CiDa.apk 已提供下载（见下方「下载」）；
+- ✅ **Windows 版下载**：CiDa-Windows.zip 已提供下载（见下方「下载」）。
 
 ## 后续计划
 
@@ -123,6 +124,7 @@
 
 - **ZIP 下载（v1.0.0，2.30 MB）**：[下载 CiDa.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.zip)
 - **安卓 APK（v1.0.0，44.6 KB，最低支持 Android 7.0）**：[下载 CiDa.apk](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.apk)，下载后在安卓手机（Android 7.0 及以上）上打开安装，如提示未知来源，允许浏览器安装即可。
+- **Windows 版（v1.0.0，161 KB）**：[下载 CiDa-Windows.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa-Windows.zip)，在 Windows 电脑上下载后解压，打开即可使用。
 - **iOS（iPhone / iPad）添加到主屏幕**：用 Safari 打开词达网页版 → 点底部「分享」按钮 → 选择「添加到主屏幕」→ 点「添加」。之后主屏幕会出现词达图标，点开即可像 App 一样全屏使用。
 - Release 页面：https://github.com/zhaog848-coder/cida-english/releases/tag/v1.0.0
 
@@ -133,5 +135,3 @@
 - 邮箱：zhaog848@gmail.com
 
 使用中有任何问题或建议，欢迎发邮件到 zhaog848@gmail.com，我们会认真回复。
-
-
