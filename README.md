@@ -159,7 +159,7 @@
 - **Windows 完整版（v1.4.1，约 13.35MB）**：[下载 CiDa-Windows.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.4.1/CiDa-Windows.zip)，在 Windows 电脑上下载后解压，打开即可使用。完整版功能齐全，推荐 Windows 用户下载这一版。
 - **ZIP 下载（v1.0.0，2.30 MB）**：[下载 CiDa.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.zip)
 - **iOS IPA 未签名版（v1.0.0，317 KB）**：[下载 CiDa.ipa](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.ipa)。此 IPA **未签名**，不能直接安装，需用 **AltStore / SideStore 自签**后安装，免费自签 **7 天过期**，到期需续签；也可有 Mac 的用户用 **Xcode 重编译壳**自行签名安装。
-- **iPhone / iPad 推荐方式：Safari 打开在线版添加到主屏幕**：在 iPhone 上用 **Safari 打开词达在线版**（公开网址待发布，发布后会在这里公布），点底部「分享」按钮 → 选择「添加到主屏幕」→ 点「添加」。之后主屏幕会出现词达图标，点开即可像 App 一样全屏使用，**免签名、不过期，推荐大多数 iPhone / iPad 用户用这种方式**。
+- **iPhone / iPad 推荐方式：Safari 打开在线版添加到主屏幕**：在 iPhone 上用 **Safari 打开词达在线版**（在线版 https://cida.pages.dev/），点底部「分享」按钮 → 选择「添加到主屏幕」→ 点「添加」。之后主屏幕会出现词达图标，点开即可像 App 一样全屏使用，**免签名、不过期，推荐大多数 iPhone / iPad 用户用这种方式**。
 - 最新 Release（v1.4.1 完整版）：https://github.com/zhaog848-coder/cida-english/releases/tag/v1.4.1
 - 旧版 Release（v1.0.0，含 CiDa.zip 与 CiDa.ipa）：https://github.com/zhaog848-coder/cida-english/releases/tag/v1.0.0
 
