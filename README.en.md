@@ -2,19 +2,19 @@
 
 # CiDa - English Learning App
 
-CiDa is a **free** English learning app, now updated to **v1.1.0 Complete Edition** (the Android and Windows packages have been replaced with the complete edition). It features a **Liquid Glass** interface with Google Pixel-style **Material You** design and a **splash animation**; your **study plan comes first** - open the app, see today's plan, then learn through **one learning flow, one lesson**. **Speed-optimized** for faster startup and smoother switching. **Updated weekly.**
+CiDa is a **free** English learning app, now updated to **v1.4.1 Complete Edition** (the Android and Windows packages have been replaced with the complete edition). It features a **Liquid Glass** interface with Google Pixel-style **Material You** design and a **splash animation**; your **study plan comes first** - open the app, see today's plan, then learn through **one learning flow, one lesson**. **Speed-optimized** for faster startup and smoother switching. **Updated weekly.**
 
-## Highlights of the Latest Version (v1.1.0 Complete Edition)
+## Highlights of the Latest Version (v1.4.1 Complete Edition)
 
 - **Study plan first**: your study plan and today's tasks are front and center when you open the app - set the goal first, then learn;
 - **Liquid Glass interface**: translucent Liquid Glass cards and buttons with Material You colors, beautiful and easy to use;
 - **Speed optimization**: faster startup, page turns, word lookups, and module switching - open and learn, no lag;
-- **v1.1.0 Complete Edition**: the Android CiDa.apk and Windows CiDa-Windows.zip packages have been replaced with the complete edition - all features included in one download;
+- **v1.4.1 Complete Edition**: the Android CiDa.apk and Windows CiDa-Windows.zip packages have been replaced with the complete edition - all features included in one download;
 - **Splash animation**: a polished opening animation plays when you launch the app, before you start learning;
-- **Photo translation**: point your camera at English text and get it translated - textbooks, exam papers, signs, and menus, snapped and understood in seconds;
+- **Photo translation (online version)**: point your camera at English text and get it translated - textbooks, exam papers, signs, and menus, snapped and understood in seconds;
 - **AI error correction**: when you write sentences or do exercises, AI points out your mistakes and shows the correction, so you can see exactly what went wrong;
 - **Free to use**: all learning features are free;
-- **Account sign-in with saved progress**: sign in and your progress, mistake book, and word list are saved automatically, so you can switch devices and keep learning (Sign in with Apple is reserved and coming soon);
+- **Account sign-in with saved progress**: sign in and your progress, mistake book, and word list are saved automatically, with progress saved on this device (not yet synced with the online version) (Sign in with Apple is reserved and coming soon);
 - **One learning flow, one lesson**: every lesson runs through "Review -> New Words -> Phrases -> Listening -> Passage -> Quiz";
 - **Daily volume by age group and goal**: recommended amounts by age group and goal, or choose your own pace - **20 / 30 / 50 words per day**;
 - **Automatic word pronunciation and shadowing**: words are read aloud automatically, and you can shadow them;
@@ -57,7 +57,7 @@ When you write English sentences or do exercises, **AI error correction** checks
 
 ### Account Sign-In and Saved Progress
 
-Register and sign in, and your learning progress, daily check-ins, mistake book, and word list are saved to your account. Sign in on another device and pick up right where you left off. **Sign in with Apple is reserved** and will open in a future version.
+Register and sign in, and your learning progress, daily check-ins, mistake book, and word list are saved to your account. Progress is saved on this device (not yet synced with the online version). **Sign in with Apple is reserved** and will open in a future version.
 
 ### One Learning Flow, One Lesson
 
@@ -129,7 +129,7 @@ This repository includes the English training e-book `english-training-ebook.pdf
 - [x] **Liquid Glass interface**: the Liquid Glass look is live;
 - [x] **Study plan first**: plan and today's tasks shown first on open;
 - [x] **Speed optimization**: faster startup and switching;
-- [x] **v1.1.0 Complete Edition**: Android and Windows packages replaced with the complete edition (see Download below);
+- [x] **v1.4.1 Complete Edition**: Android and Windows packages replaced with the complete edition (see Download below);
 - [x] **Splash animation**: the opening animation is live;
 - [x] **Photo translation**: camera recognition and translation is live;
 - [x] **AI error correction**: AI spelling/grammar checking with corrections is live;
@@ -138,8 +138,8 @@ This repository includes the English training e-book `english-training-ebook.pdf
 - [x] **Guardian pet widget**: guardian pet and home-screen widget are live;
 - [x] **48 illustrated words**: selected word illustrations are live;
 - [x] **ZIP download**: CiDa.zip is available (v1.0.0, see Download below);
-- [x] **Android APK download**: CiDa.apk Complete Edition is available (v1.1.0, see Download below);
-- [x] **Windows download**: CiDa-Windows.zip Complete Edition is available (v1.1.0, see Download below);
+- [x] **Android APK download**: CiDa.apk Complete Edition is available (v1.4.1, see Download below);
+- [x] **Windows download**: CiDa-Windows.zip Complete Edition is available (v1.4.1, see Download below);
 - [x] **iOS IPA download**: CiDa.ipa (unsigned, v1.0.0) is available, self-signing required (see Download below).
 
 ## Roadmap
@@ -153,14 +153,14 @@ This repository includes the English training e-book `english-training-ebook.pdf
 
 Vocabulary data comes from the open-source ECDICT project under the MIT License. Thanks to the open-source community.
 
-## Download (Free, v1.1.0 Complete Edition)
+## Download (Free, v1.4.1 Complete Edition)
 
-- **Android APK Complete Edition (v1.1.0, 52.6 KB, requires Android 7.0 or later)**: [Download CiDa.apk](https://github.com/zhaog848-coder/cida-english/releases/download/v1.1.0/CiDa.apk) - download and open it on your Android phone (Android 7.0+) to install; allow installs from your browser if prompted about unknown sources. The Complete Edition includes all features and is the recommended download for Android users.
-- **Windows Complete Edition (v1.1.0, 165 KB)**: [Download CiDa-Windows.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.1.0/CiDa-Windows.zip) - download it on your Windows PC, unzip, and open it to start learning. The Complete Edition includes all features and is the recommended download for Windows users.
+- **Android APK Complete Edition (v1.4.1, about 14MB, requires Android 7.0 or later)**: [Download CiDa.apk](https://github.com/zhaog848-coder/cida-english/releases/download/v1.4.1/CiDa.apk) - download and open it on your Android phone (Android 7.0+) to install; allow installs from your browser if prompted about unknown sources. The Complete Edition includes all features and is the recommended download for Android users.
+- **Windows Complete Edition (v1.4.1, about 13.35MB)**: [Download CiDa-Windows.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.4.1/CiDa-Windows.zip) - download it on your Windows PC, unzip, and open it to start learning. The Complete Edition includes all features and is the recommended download for Windows users.
 - **ZIP download (v1.0.0, 2.30 MB)**: [Download CiDa.zip](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.zip)
 - **iOS IPA, unsigned (v1.0.0, 317 KB)**: [Download CiDa.ipa](https://github.com/zhaog848-coder/cida-english/releases/download/v1.0.0/CiDa.ipa). This IPA is **unsigned** and cannot be installed directly: self-sign it with **AltStore / SideStore** first (free self-signing **expires after 7 days** and must be renewed), or, if you have a Mac, **rebuild the shell with Xcode** and sign it yourself.
-- **iPhone / iPad recommended: open the online version in Safari and Add to Home Screen**: on your iPhone, **open the CiDa online version in Safari** (the public URL is not published yet and will be announced here once it is), tap the Share button, choose "Add to Home Screen", then tap "Add". A CiDa icon will appear on your Home Screen; tap it to use CiDa full-screen, just like an app - **no signing, no expiry, recommended for most iPhone / iPad users**.
-- Latest release (v1.1.0 Complete Edition): https://github.com/zhaog848-coder/cida-english/releases/tag/v1.1.0
+- **iPhone / iPad recommended: open the online version in Safari and Add to Home Screen**: on your iPhone, **open the CiDa online version in Safari** at https://cida.pages.dev/, tap the Share button, choose "Add to Home Screen", then tap "Add". A CiDa icon will appear on your Home Screen; tap it to use CiDa full-screen, just like an app - **no signing, no expiry, recommended for most iPhone / iPad users**.
+- Latest release (v1.4.1 Complete Edition): https://github.com/zhaog848-coder/cida-english/releases/tag/v1.4.1
 - Previous release (v1.0.0, with CiDa.zip and CiDa.ipa): https://github.com/zhaog848-coder/cida-english/releases/tag/v1.0.0
 
 ## Contact
